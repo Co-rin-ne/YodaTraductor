@@ -1,0 +1,14 @@
+c:\Users\marie\Nouveau dossier\YodaTranslator\bin\Debug\net10.0\YodaTranslator.exe
+c:\Users\marie\Nouveau dossier\YodaTranslator\bin\Debug\net10.0\YodaTranslator.deps.json
+c:\Users\marie\Nouveau dossier\YodaTranslator\bin\Debug\net10.0\YodaTranslator.runtimeconfig.json
+c:\Users\marie\Nouveau dossier\YodaTranslator\bin\Debug\net10.0\YodaTranslator.dll
+c:\Users\marie\Nouveau dossier\YodaTranslator\bin\Debug\net10.0\YodaTranslator.pdb
+c:\Users\marie\Nouveau dossier\YodaTranslator\obj\Debug\net10.0\YodaTranslator.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\marie\Nouveau dossier\YodaTranslator\obj\Debug\net10.0\YodaTranslator.AssemblyInfoInputs.cache
+c:\Users\marie\Nouveau dossier\YodaTranslator\obj\Debug\net10.0\YodaTranslator.AssemblyInfo.cs
+c:\Users\marie\Nouveau dossier\YodaTranslator\obj\Debug\net10.0\YodaTranslator.csproj.CoreCompileInputs.cache
+c:\Users\marie\Nouveau dossier\YodaTranslator\obj\Debug\net10.0\YodaTranslator.dll
+c:\Users\marie\Nouveau dossier\YodaTranslator\obj\Debug\net10.0\refint\YodaTranslator.dll
+c:\Users\marie\Nouveau dossier\YodaTranslator\obj\Debug\net10.0\YodaTranslator.pdb
+c:\Users\marie\Nouveau dossier\YodaTranslator\obj\Debug\net10.0\YodaTranslator.genruntimeconfig.cache
+c:\Users\marie\Nouveau dossier\YodaTranslator\obj\Debug\net10.0\ref\YodaTranslator.dll
